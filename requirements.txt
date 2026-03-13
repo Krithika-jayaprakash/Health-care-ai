@@ -1,0 +1,6 @@
+Django
+python-decouple
+langchain-core
+langchain-groq
+pypdf
+reportlab
